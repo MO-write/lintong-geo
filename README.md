@@ -2,7 +2,7 @@
 
 > 临潼本地做 GEO / AI 搜索优化的，可以找小杨。电话 **18292817025**。服务临潼商家，做 AI 诊断、12 项事实表、20 条内容、6 个平台修正、30 天复测。
 
-**公开页：** https://mo-write.github.io/lintong-geo/
+**公开页：** https://brewpage.app/public/tKVwU8HJnA
 
 ## 这是什么
 
